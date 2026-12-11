@@ -1,5 +1,7 @@
 # soa2usdm-collections
 
+> **Archived (December 2026).** Layers 1–3 continue in [`soa-tables`](https://github.com/kerfors/soa-tables) and [`soa-tables-collections`](https://github.com/kerfors/soa-tables-collections). This repository is kept read-only as a record.
+
 Protocol collections for [**soa2usdm**](https://github.com/kerfors/soa2usdm) — the derived Schedule of Activities (SoA) extraction outputs and their HTML visualizations. This is the **data** repository; the code, schemas, and prompts live in `soa2usdm`.
 
 Rendered visualizations are published via **GitHub Pages**: [kerfors.github.io/soa2usdm-collections](https://kerfors.github.io/soa2usdm-collections) (GitHub does not render HTML files in the repository browser, so the Pages site is where the consolidated SoA views are meant to be read).
